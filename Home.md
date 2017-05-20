@@ -1,7 +1,7 @@
 ### My Android Documents
 
 
-## Alert Dialog     
+#### Alert Dialog     
     AlertDialog.Builder alert = new AlertDialog.Builder( MainActivity.this );
     alert.setMessage( "hello" );
     alert.setPositiveButton();
