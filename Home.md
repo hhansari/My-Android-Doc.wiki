@@ -1,13 +1,27 @@
 ### My Android Documents
 
 
-#### Alert Dialog #1     
-    AlertDialog.Builder alert = new AlertDialog.Builder( Context );
-    alert.setMessage( "hello" );
-    alert.setPositiveButton();
-    alert.setNegativeButton();
-    alert.setNeutralButton();
-    alert.show();
+#### Alert Dialog
+#1     
+
+    AlertDialog.Builder builder = new AlertDialog.Builder( Context );
+    builder.setMessage( "hello" );
+    builder.setPositiveButton();
+    builder.setNegativeButton();
+    builder.setNeutralButton();
+    builder.show();
+
+#2 (Recommended)     
+
+    AlertDialog.Builder builder = new AlertDialog.Builder( Context );
+    builder.setView(R.layout.<layout>);
+    AlertDialog dialog = builder.create(); //you need AlertDialog for access to layouts id 
+    dialog.show();
+
+if you have a TextView in dialog.    
+
+    TextView textView = (TextView) dialog.findViewById(R.id.footerTextView);
+    textView.setOnClickListener(new ... );
 
 
 #### Custom Dialog    
