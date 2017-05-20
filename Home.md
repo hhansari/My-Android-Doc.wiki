@@ -13,7 +13,8 @@
 #### Custom Dialog    
     Dialog dialog = new Dialog( Context );
     dialog.setContentView( R.layout.<layout>);    
-if you have Button in your <layout>.    
+if you have Button in your <layout>.      
+
     Button button = (Button) <layout>.findViewById(R.id.<id>);
     button.setOnClickListener( new .....);
     dialog.show();
