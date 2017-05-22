@@ -28,6 +28,8 @@ if you have a TextView in dialog.
 
 
 ### Custom Dialog    
+
+![Custom](https://raw.githubusercontent.com/hhansari/My-Android-Doc/master/Screenshot%20at%202017-05-22%2018%3A24%3A06.jpg)
     Dialog dialog = new Dialog( Context );
     dialog.setContentView( R.layout.<layout>);    
 if you have Button in your <layout>.      
