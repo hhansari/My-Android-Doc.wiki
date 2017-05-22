@@ -1,7 +1,7 @@
 ## My Android Documents
  My-Android-Doc/Screenshot at 2017-05-22 18:13:37.jpg 
 
-#### Alert Dialog
+### Alert Dialog
 #1     
 
     AlertDialog.Builder builder = new AlertDialog.Builder( Context );
