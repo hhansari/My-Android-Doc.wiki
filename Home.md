@@ -1,4 +1,4 @@
-### My Android Documents
+## My Android Documents
 
 
 #### Alert Dialog
@@ -24,7 +24,7 @@ if you have a TextView in dialog.
     textView.setOnClickListener(new ... );
 
 
-#### Custom Dialog    
+### Custom Dialog    
     Dialog dialog = new Dialog( Context );
     dialog.setContentView( R.layout.<layout>);    
 if you have Button in your <layout>.      
