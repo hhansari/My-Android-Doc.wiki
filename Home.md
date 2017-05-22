@@ -1,5 +1,5 @@
 ## My Android Documents
-
+ My-Android-Doc/Screenshot at 2017-05-22 18:13:37.jpg 
 
 #### Alert Dialog
 #1     
@@ -12,6 +12,9 @@
     builder.show();
 
 #2 (Recommended)     
+
+![Alert Dialog](https://raw.githubusercontent.com/hhansari/My-Android-Doc/master/Screenshot%20at%202017-05-22%2018%3A13%3A37.jpg)
+
 
     AlertDialog.Builder builder = new AlertDialog.Builder( Context );
     builder.setView(R.layout.<layout>);
