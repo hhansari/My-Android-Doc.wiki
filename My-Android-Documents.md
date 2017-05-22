@@ -1,4 +1,4 @@
-## My Android Documents
+## Dialog
  My-Android-Doc/Screenshot at 2017-05-22 18:13:37.jpg 
 
 ### Alert Dialog
