@@ -38,3 +38,21 @@ if you have Button in your <layout>.
     Button button = (Button) <layout>.findViewById(R.id.<id>);
     button.setOnClickListener( new .....);
     dialog.show();
+
+### Time Picker Dialog     
+
+![Time Picker Dialog](https://raw.githubusercontent.com/hhansari/My-Android-Doc/master/Screenshot%20at%202017-05-24%2001%3A46%3A23.jpg)     
+
+    TimePickerDialog dialog = new TimePickerDialog(MainActivity.this, new TimePickerDialog.OnTimeSetListener()... , 10, 22, true);
+    //this method give you :  (int hourOfDay, int minute)
+    dialog.show();      
+
+
+### Date Picker Dialog     
+![Date Picker Dialog](https://raw.githubusercontent.com/hhansari/My-Android-Doc/master/Screenshot%20at%202017-05-24%2002%3A09%3A49.jpg)      
+
+    DatePickerDialog dialog = new DatePickerDialog(MainActivity.this, new DatePickerDialog.OnDateSetListener()... , int year, int month, int dayOfMonth) {
+    //this method give you :  (int year, int month, int dayOfMonth)
+    }
+    }, 2017, 5, 22);
+    dialog.show();
