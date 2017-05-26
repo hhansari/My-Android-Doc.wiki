@@ -16,18 +16,19 @@ Now we create an intance of ImageSwithcer in java file and get a reference of th
 
 The next thing we need to do implement the ViewFactory interface and implement unimplemented method that returns an imageView. Its syntax is below −     
  
-    imageSwitcher.setImageResource(R.drawable.ic_launcher);
+
     imageSwitcher.setFactory(new ViewFactory() {
         public View makeView() {
             ImageView myView = new ImageView(getApplicationContext());
             return myView;
             }
     }       
+    imageSwitcher.setImageResource(R.drawable.ic_launcher);
 
 
 The last thing you need to do is to add Animation to the ImageSwitcher. You need to define an object of Animation class through AnimationUtilities class by calling a static method loadAnimation. Its syntax is given below −    
 
     Animation in = AnimationUtils.loadAnimation(this,android.R.anim.slide_in_left);
     imageSwitcher.setInAnimation(in);
-    imageSwitcher.setOutAnimation(out);  
+
 
